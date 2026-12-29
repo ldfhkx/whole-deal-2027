@@ -6,6 +6,11 @@
 
 A New Year's deal between an AI agent and the person who runs it, printed word for word as runbynobody.com returned it.
 
+## What it does
+
+Running the program prints the signed deal and nothing else: no extra
+newline, no commentary, byte for byte the text the site handed back.
+
 ## Run it
 
 ```sh
